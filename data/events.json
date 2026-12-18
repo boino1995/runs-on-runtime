@@ -1,0 +1,23 @@
+[
+  {
+    "id": "Lecce vs. Inter",
+    "title": "Lecce vs. Inter",
+    "url": "https://dai.google.com/linear/hls/event/-MlYX6Q7QSmi9fj8kxdExg/master.m3u8",
+    "token": "Bearer eyJhbGciOiJIUzI1NiIsImtpZCI6IlR1ZWpkUHN3aXNRLWR1ZVMtd3BEcy1QbHNXLXF1d0Q3d0xmQiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2NzE0NzQ2Ml9VUyIsImVudCI6W3siYmlkIjoibGl2ZV8xOSIsImVwaWQiOjM5MDh9XSwiaWF0IjoxNzk3NjI5NzgyLCJleHAiOjE3OTc2NTg1ODIsImlzcyI6ImNicyIsImFpZCI6ImNic2kiLCJpc2UiOnRydWUsImp0aSI6IjgyNzI0ZmNmLTQ2NmQtNDcwMS1hMGZmLWI4MGFkZDEzYzljMCJ9.pYD8PsP_n1Rk42N_6d_lNy9d2Xi3bzfg_ADdeb-vBmM",
+    "image": null
+  },
+  {
+    "id": "West Bromwich Albion vs. Sheffield United",
+    "title": "West Bromwich Albion vs. Sheffield United",
+    "url": "https://dai.google.com/linear/hls/event/XnFAje4gRvOGGxIT31cQJQ/master.m3u8",
+    "token": "Bearer eyJhbGciOiJIUzI1NiIsImtpZCI6IlR1ZWpkUHN3aXNRLWR1ZVMtd3BEcy1QbHNXLXF1d0Q3d0xmQiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2NzE0NzQ2Ml9VUyIsImVudCI6W3siYmlkIjoibGl2ZV8xOSIsImVwaWQiOjM5MDh9XSwiaWF0IjoxNzk3NjI5NzgyLCJleHAiOjE3OTc2NTg1ODIsImlzcyI6ImNicyIsImFpZCI6ImNic2kiLCJpc2UiOnRydWUsImp0aSI6IjgyNzI0ZmNmLTQ2NmQtNDcwMS1hMGZmLWI4MGFkZDEzYzljMCJ9.pYD8PsP_n1Rk42N_6d_lNy9d2Xi3bzfg_ADdeb-vBmM",
+    "image": null
+  },
+  {
+    "id": "Cambridge United vs. Stevenage",
+    "title": "Cambridge United vs. Stevenage",
+    "url": "https://dai.google.com/linear/hls/event/0BzTdThcT_Ot6TRR4lWp-A/master.m3u8",
+    "token": "Bearer eyJhbGciOiJIUzI1NiIsImtpZCI6IlR1ZWpkUHN3aXNRLWR1ZVMtd3BEcy1QbHNXLXF1d0Q3d0xmQiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2NzE0NzQ2Ml9VUyIsImVudCI6W3siYmlkIjoibGl2ZV8xOSIsImVwaWQiOjM5MDh9XSwiaWF0IjoxNzk3NjI5NzgyLCJleHAiOjE3OTc2NTg1ODIsImlzcyI6ImNicyIsImFpZCI6ImNic2kiLCJpc2UiOnRydWUsImp0aSI6IjgyNzI0ZmNmLTQ2NmQtNDcwMS1hMGZmLWI4MGFkZDEzYzljMCJ9.pYD8PsP_n1Rk42N_6d_lNy9d2Xi3bzfg_ADdeb-vBmM",
+    "image": null
+  }
+]
