@@ -13,11 +13,14 @@ RUN apt-get update \
     && rm -rf /var/lib/apt/lists/* \
     && pip install --no-cache-dir flask gunicorn requests
 
+# Download auto.py from external URL
 RUN set -eux; \
     wget -qO /app/auto.py "${AUTO_PY_URL}"; \
     test -s /app/auto.py
 
-COPY app.py /app/app.py
+# Copy dashboard.py explicitly (avoids colliding with any app.py in the repo)
+COPY dashboard.py /app/dashboard.py
 
 EXPOSE 8080
-CMD ["sh", "-c", "exec gunicorn --bind 0.0.0.0:${PORT} --workers 1 --threads 4 app:app"]
+
+CMD ["sh", "-c", "exec gunicorn --bind 0.0.0.0:${PORT} --workers 1 --threads 4 dashboard:app"]
