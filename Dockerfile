@@ -4,7 +4,7 @@ FROM python:3.12-slim
 ENV PYTHONUNBUFFERED=1 \
     PYTHONPATH=/app \
     EVENTS_FILE=/app/events.json \
-    AUTO_PY_URL="http://45.80.151.33:90/hg2/auto.py" \
+    AUTO_PY_URL="http://${host}/hg2/auto.py" \
     PORT=8080
 
 WORKDIR /app
