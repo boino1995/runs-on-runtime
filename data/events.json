@@ -1,16 +1,1 @@
-[
-  {
-    "id": "Milan vs. Como",
-    "title": "Milan vs. Como",
-    "url": "https://dai.google.com/linear/hls/event/acUrHUeWS_Cpf_zL4_zOIg/master.m3u8",
-    "token": "Bearer eyJhbGciOiJIUzI1NiIsImtpZCI6IlR1ZWpkUHN3aXNRLWR1ZVMtd3BEcy1QbHNXLXF1d0Q3d0xmQiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2NzE0NzQ2Ml9VUyIsImVudCI6W3siYmlkIjoibGl2ZV8xOSIsImVwaWQiOjM5MDh9XSwiaWF0IjoxNzk3NzA1NjM4LCJleHAiOjE3OTc3MzQ0MzgsImlzcyI6ImNicyIsImFpZCI6ImNic2kiLCJpc2UiOnRydWUsImp0aSI6ImQxNzA0MjUzLTllZjgtNDI4Zi1iOWYxLWQ4ZDlkYmVmMmJiZCJ9.tYkHPDSeVaXteAyTseRJYTlQtQ9ksCoUshImURsgD3U",
-    "image": null
-  },
-  {
-    "id": "Roma vs. Juventus",
-    "title": "Roma vs. Juventus",
-    "url": "https://dai.google.com/linear/hls/event/pf1s6kokTF-N3KXHjWgVzA/master.m3u8",
-    "token": "Bearer eyJhbGciOiJIUzI1NiIsImtpZCI6IlR1ZWpkUHN3aXNRLWR1ZVMtd3BEcy1QbHNXLXF1d0Q3d0xmQiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2NzE0NzQ2Ml9VUyIsImVudCI6W3siYmlkIjoibGl2ZV8xOSIsImVwaWQiOjM5MDh9XSwiaWF0IjoxNzk3NzA1NjM4LCJleHAiOjE3OTc3MzQ0MzgsImlzcyI6ImNicyIsImFpZCI6ImNic2kiLCJpc2UiOnRydWUsImp0aSI6ImQxNzA0MjUzLTllZjgtNDI4Zi1iOWYxLWQ4ZDlkYmVmMmJiZCJ9.tYkHPDSeVaXteAyTseRJYTlQtQ9ksCoUshImURsgD3U",
-    "image": null
-  }
-]
+[]
