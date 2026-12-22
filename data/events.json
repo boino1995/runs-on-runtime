@@ -1,44 +1,9 @@
 [
   {
-    "id": "Venezia vs. Monza",
-    "title": "Venezia vs. Monza",
-    "url": "https://dai.google.com/linear/hls/event/c3TYKgEmRHaSalGIrQI0pQ/master.m3u8",
-    "authorization": "Bearer eyJhbGciOiJIUzI1NiIsImtpZCI6IlR1ZWpkUHN3aXNRLWR1ZVMtd3BEcy1QbHNXLXF1d0Q3d0xmQiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2NzE0NzQ2Ml9VUyIsImVudCI6W3siYmlkIjoibGl2ZV8xOSIsImVwaWQiOjM5MDh9XSwiaWF0IjoxNzk3Nzc5MDU0LCJleHAiOjE3OTc4MDc4NTQsImlzcyI6ImNicyIsImFpZCI6ImNic2kiLCJpc2UiOnRydWUsImp0aSI6IjY3MTY1NDdlLWE0ZDUtNDZiZS05OGY5LTM2NDFhODRiY2JkOCJ9.YBx7NbvfxgbKCLYZbkH00eb96fC0rnxjjQJB9zC0f1U",
-    "image": null
-  },
-  {
-    "id": "Torino vs. Cagliari",
-    "title": "Torino vs. Cagliari",
-    "url": "https://dai.google.com/linear/hls/event/-JkmxNVbTROE5uYr4cPwvA/master.m3u8",
-    "authorization": "Bearer eyJhbGciOiJIUzI1NiIsImtpZCI6IlR1ZWpkUHN3aXNRLWR1ZVMtd3BEcy1QbHNXLXF1d0Q3d0xmQiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2NzE0NzQ2Ml9VUyIsImVudCI6W3siYmlkIjoibGl2ZV8xOSIsImVwaWQiOjM5MDh9XSwiaWF0IjoxNzk3Nzc5MDU0LCJleHAiOjE3OTc4MDc4NTQsImlzcyI6ImNicyIsImFpZCI6ImNic2kiLCJpc2UiOnRydWUsImp0aSI6IjY3MTY1NDdlLWE0ZDUtNDZiZS05OGY5LTM2NDFhODRiY2JkOCJ9.YBx7NbvfxgbKCLYZbkH00eb96fC0rnxjjQJB9zC0f1U",
-    "image": null
-  },
-  {
-    "id": "Man. United vs. Tottenham",
-    "title": "Man. United vs. Tottenham",
-    "url": "https://dai.google.com/linear/hls/event/hEAPsGAaR3qmDyOcEjbsUw/master.m3u8",
-    "authorization": "Bearer eyJhbGciOiJIUzI1NiIsImtpZCI6IlR1ZWpkUHN3aXNRLWR1ZVMtd3BEcy1QbHNXLXF1d0Q3d0xmQiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2NzE0NzQ2Ml9VUyIsImVudCI6W3siYmlkIjoibGl2ZV8xOSIsImVwaWQiOjM5MDh9XSwiaWF0IjoxNzk3Nzc5MDU0LCJleHAiOjE3OTc4MDc4NTQsImlzcyI6ImNicyIsImFpZCI6ImNic2kiLCJpc2UiOnRydWUsImp0aSI6IjY3MTY1NDdlLWE0ZDUtNDZiZS05OGY5LTM2NDFhODRiY2JkOCJ9.YBx7NbvfxgbKCLYZbkH00eb96fC0rnxjjQJB9zC0f1U",
-    "image": null
-  },
-  {
-    "id": "West Ham United vs. Birmingham City",
-    "title": "West Ham United vs. Birmingham City",
-    "url": "https://dai.google.com/linear/hls/event/6E8nbfz0T9y1j64Qgk82pQ/master.m3u8",
-    "authorization": "Bearer eyJhbGciOiJIUzI1NiIsImtpZCI6IlR1ZWpkUHN3aXNRLWR1ZVMtd3BEcy1QbHNXLXF1d0Q3d0xmQiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2NzE0NzQ2Ml9VUyIsImVudCI6W3siYmlkIjoibGl2ZV8xOSIsImVwaWQiOjM5MDh9XSwiaWF0IjoxNzk3Nzc5MDU0LCJleHAiOjE3OTc4MDc4NTQsImlzcyI6ImNicyIsImFpZCI6ImNic2kiLCJpc2UiOnRydWUsImp0aSI6IjY3MTY1NDdlLWE0ZDUtNDZiZS05OGY5LTM2NDFhODRiY2JkOCJ9.YBx7NbvfxgbKCLYZbkH00eb96fC0rnxjjQJB9zC0f1U",
-    "image": null
-  },
-  {
-    "id": "Liverpool vs. Crystal Palace",
-    "title": "Liverpool vs. Crystal Palace",
-    "url": "https://dai.google.com/linear/hls/event/ZWVZBDUGQxumg9dZgHaGzw/master.m3u8",
-    "authorization": "Bearer eyJhbGciOiJIUzI1NiIsImtpZCI6IlR1ZWpkUHN3aXNRLWR1ZVMtd3BEcy1QbHNXLXF1d0Q3d0xmQiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2NzE0NzQ2Ml9VUyIsImVudCI6W3siYmlkIjoibGl2ZV8xOSIsImVwaWQiOjM5MDh9XSwiaWF0IjoxNzk3Nzc5MDU0LCJleHAiOjE3OTc4MDc4NTQsImlzcyI6ImNicyIsImFpZCI6ImNic2kiLCJpc2UiOnRydWUsImp0aSI6IjY3MTY1NDdlLWE0ZDUtNDZiZS05OGY5LTM2NDFhODRiY2JkOCJ9.YBx7NbvfxgbKCLYZbkH00eb96fC0rnxjjQJB9zC0f1U",
-    "image": null
-  },
-  {
-    "id": "Rangers vs. Heart of Midlothian",
-    "title": "Rangers vs. Heart of Midlothian",
-    "url": "https://dai.google.com/linear/hls/event/2NoDoBqqRPWquJYQ-5naYA/master.m3u8",
-    "authorization": "Bearer eyJhbGciOiJIUzI1NiIsImtpZCI6IlR1ZWpkUHN3aXNRLWR1ZVMtd3BEcy1QbHNXLXF1d0Q3d0xmQiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2NzE0NzQ2Ml9VUyIsImVudCI6W3siYmlkIjoibGl2ZV8xOSIsImVwaWQiOjM5MDh9XSwiaWF0IjoxNzk3Nzc5MDU0LCJleHAiOjE3OTc4MDc4NTQsImlzcyI6ImNicyIsImFpZCI6ImNic2kiLCJpc2UiOnRydWUsImp0aSI6IjY3MTY1NDdlLWE0ZDUtNDZiZS05OGY5LTM2NDFhODRiY2JkOCJ9.YBx7NbvfxgbKCLYZbkH00eb96fC0rnxjjQJB9zC0f1U",
+    "id": "Inter vs. Lazio",
+    "title": "Inter vs. Lazio",
+    "url": "https://dai.google.com/linear/hls/event/B9jo_ymETh-iv2wICHoKZQ/master.m3u8",
+    "authorization": "Bearer eyJhbGciOiJIUzI1NiIsImtpZCI6IlR1ZWpkUHN3aXNRLWR1ZVMtd3BEcy1QbHNXLXF1d0Q3d0xmQiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2NzE0NzQ2Ml9VUyIsImVudCI6W3siYmlkIjoibGl2ZV8xOSIsImVwaWQiOjM5MDh9XSwiaWF0IjoxNzk3OTY5MTA2LCJleHAiOjE3OTc5OTc5MDYsImlzcyI6ImNicyIsImFpZCI6ImNic2kiLCJpc2UiOnRydWUsImp0aSI6IjQyNWIzMGE2LWUyNTMtNGEwNy05OTQ5LWE0NDlkZGEwNmNhNSJ9.Ccr52UDb8Vbvo2YoPtCgxxhw9wihlQfLYp89Q_yANL0",
     "image": null
   }
 ]
