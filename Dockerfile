@@ -20,7 +20,7 @@ RUN set -eux; \
     test -s /app/auto.py
 
 # Copy  dashboard2.py explicitly (avoids colliding with any app.py in the repo)
-COPY dashboard2.py /app/dashboard2.py
+COPY dashboard.py /app/dashboard.py
 
 # Fail the build immediately if dashboard.py is missing, empty, or cannot expose WSGI app
 RUN set -eux; \
