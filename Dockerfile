@@ -19,8 +19,8 @@ RUN set -eux; \
     wget -qO /app/auto.py "${AUTO_PY_URL}"; \
     test -s /app/auto.py
 
-# Copy  dashboard.py explicitly (avoids colliding with any app.py in the repo)
-COPY dashboard.py /app/dashboard.py
+# Copy  dashboard2.py explicitly (avoids colliding with any app.py in the repo)
+COPY dashboard2.py /app/dashboard2.py
 
 # Fail the build immediately if dashboard.py is missing, empty, or cannot expose WSGI app
 RUN set -eux; \
